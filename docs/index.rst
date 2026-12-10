@@ -46,10 +46,3 @@ Some of the articles are ancient, written a couple of years ago when I was young
    :caption: Linux
 
    luks-btrfs/luks-btrfs.rst
-
-.. toctree::
-   :hidden:
-   :maxdepth: 2
-   :caption: Security
-
-   uno-reverse/uno-reverse.rst 
